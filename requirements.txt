@@ -1,0 +1,5 @@
+pytest==9.2.0
+selenium==4.52.0
+webdriver-manager==4.1.2
+requests==2.34.2
+Appium-Python-Client==6.1.5
